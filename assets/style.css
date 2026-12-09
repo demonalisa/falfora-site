@@ -19,9 +19,13 @@ h1,h2,h3,.brand{font-family:"Cinzel",serif;letter-spacing:.04em;line-height:1.25
 .nav ul{list-style:none;display:flex;gap:1.6rem}
 .nav ul a{color:var(--muted);font-size:.95rem;transition:color .2s}
 .nav ul a:hover,.nav ul a.active{color:var(--gold2)}
-.menu-btn{display:none;background:none;border:0;color:var(--gold);font-size:1.6rem;cursor:pointer}
+.nav ul{margin-left:auto}
+.nav-cta{order:2;margin-left:1.4rem;padding:.45rem 1.15rem;border-radius:999px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1a1230;font-weight:600;font-size:.9rem;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 6px 22px rgba(217,180,106,.35)}
+.menu-btn{order:3;display:none;background:none;border:0;color:var(--gold);font-size:1.6rem;cursor:pointer}
 @media(max-width:760px){
   .menu-btn{display:block}
+  .nav-cta{margin-left:auto;margin-right:.8rem;padding:.4rem .9rem;font-size:.82rem}
   .nav ul{position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line);display:none}
   .nav ul.open{display:flex}
   .nav ul a{display:block;padding:14px 20px}
